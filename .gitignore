@@ -1,0 +1,10 @@
+__pycache__/
+*.csv
+# Federated learning JSON files
+federation_status.json
+# Attack logs
+attack_logs.json
+# VS Code / IDE files
+.vscode/
+.idea/
+.env
